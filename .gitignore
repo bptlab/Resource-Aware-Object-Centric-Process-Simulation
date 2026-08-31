@@ -1,0 +1,29 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+uv.lock
+
+# Linting and type checking caches
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Playground directory for notebooks
+playground/
+
+# Remove logs
+logs/
+
+# data/
+calendar-granularities/
+five-seeds/
+# ocps_data/
